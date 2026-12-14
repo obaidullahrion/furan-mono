@@ -93,7 +93,7 @@ Truth is, you don't even need another element to copy its content from. You can 
 <!-- Trigger -->
 <button
   class="btn"
-  data-clipboard-text="Just because you can doesn't mean you should - clipboard.js"
+  data-clipboard-text="Just because you can doesn't mean you should — clipboard.js"
 >
   Copy to clipboard
 </button>

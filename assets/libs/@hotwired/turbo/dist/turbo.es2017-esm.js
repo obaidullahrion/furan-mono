@@ -7161,7 +7161,7 @@ if (customElements.get("turbo-stream-source") === undefined) {
 
         For more information, see: https://turbo.hotwired.dev/handbook/building#working-with-script-elements
 
-        --
+        ——
         Suppress this warning by adding a "data-turbo-suppress-warning" attribute to: %s
       `,
         element.outerHTML
