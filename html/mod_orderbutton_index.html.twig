@@ -41,7 +41,7 @@
         <h3 class="newtheme-card-title">{{ product.title }}</h3>
     </div>
     
-    <form method="post" class="api-form" action="{{ 'api/guest/cart/add_item'|url }}" data-api-msg="{{ 'Product was added to shopping cart'|trans }}" data-api-redirect="{{ 'orderbutton'|url({ 'checkout' : 1 }) }}">
+    <form action="{{ 'api/guest/cart/add_item'|url }}" {{ fb_api_form({ message: 'Product was added to shopping cart'|trans, redirect: 'orderbutton'|url({ 'checkout' : 1 }) }) }}>
         <input type="hidden" name="CSRFToken" value="{{ CSRFToken }}"/>
         <input type="hidden" name="id" value="{{ product.id }}" />
         
