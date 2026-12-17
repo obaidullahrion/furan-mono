@@ -37,7 +37,7 @@ require("fslightbox")
 	Open the third slide (an HTML video)
 </a>
 <a data-fslightbox="gallery" href="#vimeo">
-	Open the fourth slide (a Vimeo video-a custom source)
+	Open the fourth slide (a Vimeo video—a custom source)
 </a>
 <iframe
 	id="vimeo"

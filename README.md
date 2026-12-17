@@ -104,3 +104,12 @@ _(Empty for now — be the first to contribute!)_
 <p align="center">
   Made with ❤️ by <b>Furan Mono</b> · <a href="https://www.webfuran.com">webfuran.com</a> · <a href="https://www.facebook.com/p/Webfuran-61579641807572/">Facebook</a> · <a href="https://www.instagram.com/webfuran/">Instagram</a>
 </p>
+
+## Development
+
+Third-party libraries in `assets/libs/` come from npm:
+
+```sh
+npm install        # installs the pinned libs and copies their dist files into assets/libs
+npm run release    # builds build/webfuran-<version>.zip (without preview/ and dev files)
+```

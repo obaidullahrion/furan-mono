@@ -192,3 +192,15 @@ markup so it can contain either JavaScript code or a complete `<script>` tag. On
 administrators with theme-management permissions can edit these values. The shipped
 preset also keeps the Webfuran logo URL populated, so saving custom JavaScript does not
 make the login logo disappear when a preset is initialized.
+
+## Third-party libs and release zip - 2026-12-14
+
+`assets/libs/` is generated from npm. Versions are pinned in `package.json`;
+`npm install` (or `npm run libs`) runs `scripts/sync-libs.mjs`, which copies each
+package from `node_modules` into `assets/libs/<name>` and skips `src/`, tests, demos,
+docs, coverage and build configs. Do not hand-edit files in `assets/libs/`; to update a
+library, bump its version in `package.json` and run `npm install`.
+
+`npm run release` builds `build/webfuran-<version>.zip` (version from `manifest.json`)
+with the theme files at the zip root. It excludes `preview/`, `node_modules/`,
+`build/`, `scripts/`, `package*.json`, `AGENTS.md` and `.git`.
